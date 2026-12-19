@@ -1,0 +1,10 @@
+name = input("Enter your name: ")
+reg_no = input("Enter your registration number: ")
+department = input("Enter your department: ")
+semester = input("Enter your semester: ")
+
+print("\n--- Student Information ---")
+print("Name:", name)
+print("Registration Number:", reg_no)
+print("Department:", department)
+print("Semester:", semester)
